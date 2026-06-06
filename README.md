@@ -5,6 +5,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Replay_Game-black?style=for-the-badge&logo=github)](https://github.com/Maviemorningstar09/replay-game)
 [![Status](https://img.shields.io/badge/Status-In_Development-blue?style=for-the-badge)]()
 [![License](https://img.shields.io/badge/License-CC_BY_NC_4.0-lightgrey?style=for-the-badge)](LICENSE)
+[![Language](https://img.shields.io/badge/Language-Français-blue?style=for-the-badge)]()
 
 ---
 
@@ -97,6 +98,31 @@ After months of narrative structuring and comprehensive Game Design Document dev
 
 ---
 
+## 💬 Language / Langue
+
+### 🇬🇧 English
+This project is primarily documented in English. However, the creator welcomes collaboration from French-speaking developers.
+
+### 🇫🇷 Français
+**⚠️ IMPORTANT POUR LES COLLABORATEURS FRANCOPHONES :**
+
+Ce projet est actuellement documenté en anglais. **Cependant, le créateur parle français** et préfère communiquer en français avec son équipe.
+
+**Si vous souhaitez rejoindre l'équipe :**
+- 📧 Contactez directement **Ossebylt Frane Harold** en français
+- 💬 Les discussions en français sont **totalement acceptées et bienvenues**
+- 🤝 L'équipe peut utiliser des traducteurs si nécessaire pour la documentation technique
+- 🗣️ La communication d'équipe peut être entièrement en français
+
+**Coordonnées de contact :**
+- 📧 **Email**: ossebifrane0@gmail.com (français)
+- 📱 **Instagram**: [@mavie_morningstar](https://www.instagram.com/mavie_morningstar?igsh=ZGhpaTY4ankzMm9u)
+- 💼 **LinkedIn**: [Frane Ossebylt](https://www.linkedin.com/in/frane-ossebylt-0438783b4?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+
+**N'hésitez pas à écrire en français ! 🇫🇷❤️**
+
+---
+
 ## 📚 Documentation
 
 - 📖 [**Full Game Design Document**](GAME_DESIGN_DOCUMENT.md) — Complete narrative, mechanics, and technical specs
@@ -125,13 +151,14 @@ Interested in joining the adventure?
 - 📧 **GitHub Issues** — Create a discussion or apply for roles
 - 🐦 **Twitter/X** — [@mavimorningstar09](https://twitter.com/mavimorningstar09) (if available)
 - 💬 **Direct Message** — On GitHub or Discord
+- 🇫🇷 **French speakers**: Email ossebifrane0@gmail.com directly in French!
 
 ### Interested Collaborators
 
 If you want to discuss this creative journey, feel free to:
 1. **Fork the repo** and explore the documentation
 2. **Open an Issue** introducing yourself and your interest
-3. **Send a message** via GitHub or email
+3. **Send a message** via GitHub or email (French welcome!)
 
 ---
 
